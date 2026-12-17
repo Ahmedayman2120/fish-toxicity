@@ -59,8 +59,8 @@ The training and validation loss curves stay close together, which indicates no 
 ## Getting Started
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/Ahmedayman2120/fish-toxicity.git
+cd fish-toxicity
 pip install -r requirements.txt
 python main.py
 ```
